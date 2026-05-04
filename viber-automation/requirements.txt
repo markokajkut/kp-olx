@@ -1,0 +1,4 @@
+# Viber / Appium automation (see send-message.py, test-viber.py)
+appium-python-client>=3.0.0
+Selenium>=4.0.0
+SQLAlchemy>=2.0.0
