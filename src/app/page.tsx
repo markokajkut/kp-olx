@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { SavedSearchesList } from "@/components/SavedSearchesList";
-import { AddSearchForm } from "@/components/AddSearchForm";
+import { PriceCompareExplorer } from "@/components/PriceCompareExplorer";
 
 export default function Home() {
   return (
@@ -19,21 +18,7 @@ export default function Home() {
       </header>
 
       <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-10 px-4 py-10">
-        <div>
-          <h1 className="text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-3xl">
-            Compare prices across{" "}
-            <span className="text-emerald-600 dark:text-emerald-400">OLX.ba</span>{" "}
-            &amp;{" "}
-            <span className="text-sky-600 dark:text-sky-400">KupujemProdajem</span>
-          </h1>
-          <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-            Add search URLs from either platform. All results are scraped, stored, and tracked over time.
-          </p>
-        </div>
-
-        <AddSearchForm />
-
-        <SavedSearchesList />
+        <PriceCompareExplorer />
       </main>
     </div>
   );

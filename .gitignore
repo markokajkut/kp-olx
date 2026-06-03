@@ -3,6 +3,5 @@ node_modules
 .env
 .env.local
 *.tsbuildinfo
+*.log
 data
-.venv
-viber-automation/.venv
